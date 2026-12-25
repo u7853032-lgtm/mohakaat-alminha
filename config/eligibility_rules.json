@@ -1,0 +1,41 @@
+{
+  "version": "2027.1.0",
+  "date": "2026-12-24",
+  "source": "turkiyeburslari.gov.tr (criteria) - unofficial training simulation copy",
+  "referenceDate": "2027-01-01",
+  "applicationYear": 2027,
+  "maxGraduationDate": "2027-07-31",
+  "undergraduateMaxAge": 21,
+  "minGradeGeneral": 70.0,
+  "minGradeHealthSciences": 90.0,
+  "healthScienceMajors": [
+    "medicine",
+    "dentistry",
+    "pharmacy"
+  ],
+  "excludedNationalities": [
+    "TR"
+  ],
+  "monthlyStipendTl": {
+    "undergraduate": 6500,
+    "masters": 9500,
+    "phd": 13000,
+    "source": "turkiyeburslari.gov.tr/fulltimeprograms (checked 2026-12-24)"
+  },
+  "maxPreferences": 12,
+  "maxRecommendations": 20,
+  "maxStatementChars": 3000,
+  "maxDocumentSizeBytes": 5242880,
+  "allowedDocumentExtensions": [
+    "pdf",
+    "jpg",
+    "jpeg",
+    "png",
+    "gif"
+  ],
+  "aiMinAge": 18,
+  "notes": {
+    "ar": "قواعد قابلة للتعديل من لوحة الإدارة. راجع الموقع الرسمي قبل أي تقديم حقيقي.",
+    "en": "Editable from the Admin panel. Always verify on the official website before any real application."
+  }
+}

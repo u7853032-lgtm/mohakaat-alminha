@@ -1,0 +1,49 @@
+{
+  "version": "2027.1.0",
+  "date": "2026-12-24",
+  "source": "turkiyeburslari.gov.tr/partneredprograms (verify country list annually before real application)",
+  "programs": [
+    {
+      "id": "ytb_isdb",
+      "nameAr": "المنحة المشتركة YTB – البنك الإسلامي للتنمية (IsDB)",
+      "nameEn": "YTB – Islamic Development Bank (IsDB) Joint Scholarship",
+      "descriptionAr": "برنامج مشترك للدراسة في مجالات التنمية المستدامة. بالنسبة للبكالوريوس، القائمة العربية المنشورة للتدريب (2027): جزر القمر، جيبوتي، موريتانيا، الصومال، السودان، اليمن. مصر ليست ضمن القائمة التدريبية للبكالوريوس. يُرجى التحقق من الإعلان الرسمي السنوي.",
+      "descriptionEn": "Joint program focused on SDG-aligned fields. For bachelor's (2027 training list), eligible Arab countries listed: Comoros, Djibouti, Mauritania, Somalia, Sudan, Yemen (Egypt is not included in the bachelor's training list). Verify on the official annual call.",
+      "eligibleArabCountries": ["KM", "DJ", "MR", "SO", "SD", "YE"],
+      "eligibleOtherCountries": ["BD", "NG", "ID", "PK"],
+      "hasLoanRepayment": true,
+      "loanNoteAr": "تتضمن آلية استرداد ميسّر لصندوق الوقف التعليمي بعد التخرج والعمل حسب قواعد البنك الإسلامي.",
+      "loanNoteEn": "Includes easy installment repayment to the IsDB Education Trust (IET) after graduation and employment.",
+      "verificationWarningAr": "القائمة للبكالوريوس قابلة للتغيير سنوياً؛ تحقق من الإعلان الرسمي على turkiyeburslari.gov.tr.",
+      "verificationWarningEn": "The bachelor's list may change yearly; verify on the official announcement at turkiyeburslari.gov.tr."
+    },
+    {
+      "id": "ytb_nama",
+      "nameAr": "المنحة المشتركة YTB – مؤسسة نماء (NAMA)",
+      "nameEn": "YTB – NAMA Foundation Joint Scholarship",
+      "descriptionAr": "برنامج مشترك موجه للطلاب المتميزين من دول مختارة تشمل اليمن وإندونيسيا وماليزيا.",
+      "descriptionEn": "Joint program targeting outstanding students from selected countries including Yemen, Indonesia, and Malaysia.",
+      "eligibleArabCountries": ["YE"],
+      "eligibleOtherCountries": ["ID", "MY"],
+      "hasLoanRepayment": false,
+      "loanNoteAr": "منحة كاملة دون استرداد.",
+      "loanNoteEn": "Fully funded grant without repayment.",
+      "verificationWarningAr": "تحقق من توفر البرنامج للسنة الجديدة عبر الموقع الرسمي.",
+      "verificationWarningEn": "Verify availability for the upcoming cycle on the official portal."
+    },
+    {
+      "id": "ytb_baykar",
+      "nameAr": "برنامج بايكار للتكنولوجيا المشترك (Baykar)",
+      "nameEn": "Türkiye Scholarships – Baykar Technology Joint Program",
+      "descriptionAr": "يركز على مجالات الطيران والفضاء والهندسة والحاسوب والتقنيات المتقدمة.",
+      "descriptionEn": "Focuses on aviation, space, engineering, computer science, and advanced technology fields.",
+      "eligibleArabCountries": ["EG", "SA", "JO", "PS", "SY", "LB", "IQ", "YE", "SD", "MA", "DZ", "TN", "LY", "MR", "SO", "DJ", "KM", "KW", "AE", "QA", "BH", "OM"],
+      "eligibleOtherCountries": ["ID", "PK", "BD", "NG", "MY", "AZ", "UZ", "BA"],
+      "hasLoanRepayment": false,
+      "loanNoteAr": "منحة تخصصية حسب شروط التقديم السنوية.",
+      "loanNoteEn": "Specialized scholarship per annual call terms.",
+      "verificationWarningAr": "يتطلب توافق التخصصات المختارة مع مجالات التكنولوجيا أو الهندسة أو الاقتصاد.",
+      "verificationWarningEn": "Requires selected majors aligned with technology, engineering, or economics."
+    }
+  ]
+}

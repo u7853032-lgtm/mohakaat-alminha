@@ -1,0 +1,24 @@
+{
+  "version": "2027.1.0",
+  "date": "2026-12-24",
+  "source": "Synthetic Monte Carlo simulation defaults (NOT real applicant statistics)",
+  "defaultApplicantsCount": 1500,
+  "minApplicantsCount": 1000,
+  "maxApplicantsCount": 5000,
+  "monteCarloRuns": 1000,
+  "defaultSeed": 20270110,
+  "distribution": {
+    "fileMean": 64.0,
+    "fileStd": 14.5,
+    "examMean": 62.0,
+    "examStd": 16.0,
+    "interviewMean": 68.0,
+    "interviewStd": 13.0,
+    "gradeMean": 87.5,
+    "gradeStd": 7.5
+  },
+  "globalSeatScale": 0.45,
+  "countrySeatMultiplier": 1.0,
+  "disclaimerAr": "متقدمون وهميون وأوزان مفترضة. ليست فرصتك الحقيقية في المنحة.",
+  "disclaimerEn": "Synthetic applicants and assumed weights. Not your real scholarship odds."
+}

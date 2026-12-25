@@ -1,0 +1,59 @@
+{
+  "version": "2027.1.0",
+  "date": "2026-12-24",
+  "source": "turkiyeburslari.gov.tr/calendar (expected pattern checked 2026-12-24)",
+  "isOfficialAnnouncement": false,
+  "applicationOpen": "2027-01-10",
+  "applicationClose": "2027-02-20",
+  "evaluationStart": "2027-03-01",
+  "evaluationEnd": "2027-04-30",
+  "interviewStart": "2027-04-15",
+  "interviewEnd": "2027-06-30",
+  "resultsExpected": "2027-08-05",
+  "initialProcedures": "2027-08-20",
+  "arrivalAndLanguageStart": "2027-09-15",
+  "milestones": [
+    {
+      "id": "open",
+      "date": "2027-01-10",
+      "titleAr": "فتح باب التقديم المتوقع",
+      "titleEn": "Expected Application Opening"
+    },
+    {
+      "id": "close",
+      "date": "2027-02-20",
+      "titleAr": "إغلاق التقديم المتوقع",
+      "titleEn": "Expected Application Deadline"
+    },
+    {
+      "id": "eval",
+      "date": "2027-03-15",
+      "titleAr": "فحص وتقييم الملفات",
+      "titleEn": "File Screening & Evaluation"
+    },
+    {
+      "id": "exam",
+      "date": "2027-04-05",
+      "titleAr": "الاختبار المعرفي للمرشحين (محاكاة)",
+      "titleEn": "Candidate Assessment Test (Simulation)"
+    },
+    {
+      "id": "interview",
+      "date": "2027-05-10",
+      "titleAr": "فترة المقابلات الشخصية",
+      "titleEn": "Interview Period"
+    },
+    {
+      "id": "results",
+      "date": "2027-08-05",
+      "titleAr": "إعلان النتائج المتوقع",
+      "titleEn": "Expected Results Announcement"
+    },
+    {
+      "id": "arrival",
+      "date": "2027-09-15",
+      "titleAr": "بدء السنة التحضيرية للغة التركية",
+      "titleEn": "Turkish Language Prep Year Start"
+    }
+  ]
+}

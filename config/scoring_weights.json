@@ -1,0 +1,41 @@
+{
+  "version": "2027.1.0",
+  "date": "2026-12-24",
+  "source": "Proposed training rubric (NOT official YTB formula)",
+  "disclaimerAr": "معادلات تدريبية مقترحة وليست المعادلة الرسمية للمنحة التركية.",
+  "disclaimerEn": "Proposed training rubric, not the official scholarship formula.",
+  "fileWeights": {
+    "grades": 35,
+    "activities": 15,
+    "letterOfIntent": 25,
+    "preferenceCoherence": 15,
+    "goalClarity": 10
+  },
+  "activitiesTopCount": 4,
+  "activitiesMaxPerItem": 8,
+  "letterRubric": {
+    "majorMotivation": 5,
+    "turkeyMotivation": 5,
+    "careerPlan": 5,
+    "concreteExamples": 5,
+    "writingQuality": 5
+  },
+  "recommendationRubric": {
+    "maxScore": 10,
+    "familiarity": 3,
+    "examples": 3,
+    "signatureAndContact": 2,
+    "relevance": 2,
+    "addsToFileTotal": false
+  },
+  "finalWeights": {
+    "file": 0.40,
+    "exam": 0.30,
+    "interview": 0.30
+  },
+  "interviewInviteMultiplier": 3,
+  "tieBreakers": [
+    "interview",
+    "grades"
+  ]
+}

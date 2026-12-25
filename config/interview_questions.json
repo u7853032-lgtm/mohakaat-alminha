@@ -1,0 +1,64 @@
+{
+  "version": "2027.1.0",
+  "date": "2026-12-24",
+  "source": "Original training interview questions for undergraduate applicants",
+  "minMinutes": 15,
+  "maxMinutes": 30,
+  "rubric": [
+    {"id": "clarity", "labelAr": "وضوح الهدف والتخصص", "labelEn": "Goal & Major Clarity", "max": 25},
+    {"id": "academic", "labelAr": "التمكن الأكاديمي والمنطقي", "labelEn": "Academic Readiness", "max": 20},
+    {"id": "turkey", "labelAr": "المعرفة بتركيا والدافع", "labelEn": "Türkiye Awareness & Fit", "max": 20},
+    {"id": "impact", "labelAr": "الأثر المستقبلي وخدمة البلد", "labelEn": "Future Impact", "max": 20},
+    {"id": "communication", "labelAr": "التواصل والترابط", "labelEn": "Communication & Coherence", "max": 15}
+  ],
+  "generalQuestions": [
+    {
+      "id": "int_1",
+      "category": "general",
+      "questionAr": "عرّف بنفسك في دقيقتين: أبرز محطاتك الدراسية والشخصية ولماذا تقدمت الآن؟",
+      "questionEn": "Introduce yourself briefly: your key academic/personal milestones and why you are applying now.",
+      "keywords": ["دراسة", "هدف", "مشروع", "شغف", "تخصص", "معدل", "study", "goal", "project", "passion", "major"],
+      "tipAr": "ابدأ باسمك واهتمامك الأكاديمي ثم اربط تجربة واقعية باختيارك."
+    },
+    {
+      "id": "int_2",
+      "category": "turkey",
+      "questionAr": "لماذا اخترت الدراسة في تركيا تحديداً بدلاً من بلدك أو دول أخرى؟",
+      "questionEn": "Why did you choose Türkiye specifically over your home country or other destinations?",
+      "keywords": ["تركيا", "جامعات", "بحث", "جسر", "ثقافة", "مختبرات", "تنوع", "turkey", "türkiye", "university", "research", "culture"],
+      "tipAr": "تجنب الإجابات العاطفية العامة؛ اذكر مزايا تعليمية وجغرافية ملموسة."
+    },
+    {
+      "id": "int_3",
+      "category": "major",
+      "questionAr": "ما المشكلة العملية التي تأمل في المساهمة بحلها من خلال هذا التخصص خلال 10 سنوات؟",
+      "questionEn": "What practical problem do you hope to help solve through your major in 10 years?",
+      "keywords": ["مشكلة", "حل", "بلدي", "مجتمع", "خطة", "تطبيق", "تطوير", "problem", "solve", "country", "community", "plan"],
+      "tipAr": "اربط بين الدراسة الجامعية ومشكلة محددة في مجتمعك وخطة قابلة للقياس."
+    },
+    {
+      "id": "int_4",
+      "category": "challenges",
+      "questionAr": "ما أكبر تحدٍ واجهته أثناء دراستك أو أنشطتك، وكيف تعاملت معه؟",
+      "questionEn": "What was the biggest challenge you faced in school or activities, and how did you handle it?",
+      "keywords": ["تحدي", "صعوبة", "تعلمت", "حللت", "فريق", "وقت", "نتيجة", "challenge", "learned", "solved", "team", "time"],
+      "tipAr": "استخدم أسلوب STAR: الموقف، المهمة، الإجراء، النتيجة."
+    },
+    {
+      "id": "int_5",
+      "category": "adaptation",
+      "questionAr": "كيف ستتأقلم مع السنة التحضيرية للغة التركية والعيش في ثقافة جديدة بعيداً عن أسرتك؟",
+      "questionEn": "How will you adapt to the Turkish language prep year and living away from family?",
+      "keywords": ["تأقلم", "لغة", "تركية", "ممارسة", "تواصل", "اعتماد", "أنشطة", "adapt", "turkish", "language", "practice", "independent"],
+      "tipAr": "اذكر عادات تعلم يومية وخطة لبناء شبكة دعم داخل السكن والجامعة."
+    },
+    {
+      "id": "int_6",
+      "category": "closing",
+      "questionAr": "لماذا ترى أن لجنة الاختيار ينبغي أن تمنحك هذا المقعد دون غيرك؟",
+      "questionEn": "Why should the selection committee award this seat to you?",
+      "keywords": ["التزام", "مسؤولية", "نتائج", "إثبات", "خطة", "تطوع", "commitment", "impact", "results", "plan", "consistent"],
+      "tipAr": "ركّز على الاتساق بين درجاتك وأنشطتك ورؤيتك المستقبلية."
+    }
+  ]
+}
