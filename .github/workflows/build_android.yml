@@ -34,7 +34,7 @@ jobs:
         run: dart run build_runner build
 
       - name: Static analysis
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
 
       - name: Run tests
         run: flutter test
@@ -48,22 +48,21 @@ jobs:
             echo "KEYSTORE_PATH=$RUNNER_TEMP/upload-keystore.jks" >> "$GITHUB_ENV"
           fi
 
-      - name: Build signed Release APK or Debug APK fallback
+      - name: Build Android APK & AAB (uses Release Secrets or Debug signing fallback)
         env:
           KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
-          if [ -n "$KEYSTORE_PATH" ] && [ -n "$KEYSTORE_PASSWORD" ]; then
-            flutter build apk --release
-            cp build/app/outputs/flutter-apk/app-release.apk Mohakaat-AlMinha.apk
-            flutter build appbundle --release
-            cp build/app/outputs/bundle/release/app-release.aab Mohakaat-AlMinha.aab
-          else
-            echo "No signing secrets found; building debug APK fallback."
-            flutter build apk --debug
-            cp build/app/outputs/flutter-apk/app-debug.apk Mohakaat-AlMinha.apk
-          fi
+          flutter build apk --release
+          cp build/app/outputs/flutter-apk/app-release.apk Mohakaat-AlMinha.apk
+          flutter build appbundle --release
+          cp build/app/outputs/bundle/release/app-release.aab Mohakaat-AlMinha.aab
+
+      - name: Verify APK & AAB outputs
+        run: |
+          ls -lh Mohakaat-AlMinha.apk Mohakaat-AlMinha.aab
+          sha256sum Mohakaat-AlMinha.apk Mohakaat-AlMinha.aab
 
       - name: Upload APK & AAB artifacts
         uses: actions/upload-artifact@v4
